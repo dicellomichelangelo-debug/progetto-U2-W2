@@ -1,0 +1,75 @@
+.personalizzato-row {
+  scroll-behavior: smooth;
+  transition: transform 0.5s ease;
+}
+
+.personalizzato-row-container:hover .slider-btn {
+  opacity: 1; 
+}
+
+.slider-btn {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 4%;
+  background-color: rgba(0, 0, 0, 0.5);
+  border: none;
+  color: white;
+  z-index: 2;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.left-btn { left: 0; }
+.right-btn { right: 0; }
+
+.personalizzato-row div:hover {
+  transform: scale(1.1);
+  z-index: 5;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+
+
+.personalizzato-row2 {
+  scroll-behavior: smooth;
+  transition: transform 0.5s ease;
+}
+.personalizzato2-row-container:hover .slider-btn {
+  opacity: 1; 
+}
+.personalizzato-row2 div:hover {
+  transform: scale(1.1);
+  z-index: 5;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+.personalizzato-row2 div:hover {
+  transform: scale(1.1);
+  z-index: 5;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+
+
+.personalizzato-row3 {
+  scroll-behavior: smooth;
+  transition: transform 0.5s ease;
+}
+.personalizzato3-row-container:hover .slider-btn {
+  opacity: 1; 
+}
+.personalizzato-row3 div:hover {
+  transform: scale(1.1);
+  z-index: 5;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+.personalizzato-row3 div:hover {
+  transform: scale(1.1);
+  z-index: 5;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
